@@ -64,6 +64,7 @@ GEM
     method_source (1.1.0)
     milemarker (1.0.2)
       logger
+    mini_portile2 (2.8.9)
     mysql2 (0.5.7)
       bigdecimal
     parallel (2.3.0)
@@ -83,7 +84,7 @@ GEM
       method_source (~> 1.0)
       reline (>= 0.6.0)
     racc (1.8.1)
-    rack (3.2.7)
+    rack (3.2.9)
     rackup (2.3.1)
       rack (>= 3)
     rainbow (3.1.1)
@@ -136,6 +137,8 @@ GEM
       bigdecimal
     simplecov (1.3.2)
     simplecov-lcov (0.9.0)
+    sqlite3 (2.10.2)
+      mini_portile2 (~> 2.8.0)
     sqlite3 (2.10.2-aarch64-linux-gnu)
     sqlite3 (2.10.2-x86_64-linux-gnu)
     standard (1.57.0)
