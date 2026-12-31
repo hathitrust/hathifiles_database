@@ -29,7 +29,7 @@ GEM
     bigdecimal (4.1.3)
     coderay (1.1.3)
     date_named_file (0.1.1)
-    debug (1.11.1)
+    debug (1.11.2)
       irb (~> 1.10)
       reline (>= 0.3.8)
     deep_merge (1.2.2)
@@ -38,7 +38,7 @@ GEM
     dry-cli (1.4.1)
     dry-files (1.1.0)
     dry-inflector (1.3.1)
-    erb (6.0.7)
+    erb (6.1.0)
     ettin (1.3.0)
       deep_merge
     hanami-cli (3.0.0)
@@ -50,8 +50,8 @@ GEM
       rackup
       rake (~> 13.0)
       zeitwerk (~> 2.6)
-    io-console (0.9.5)
-    irb (1.18.0)
+    io-console (0.9.6)
+    irb (1.19.0)
       pp (>= 0.6.0)
       prism (>= 1.3.0)
       rdoc (>= 4.0.0)
@@ -64,6 +64,7 @@ GEM
     method_source (1.1.0)
     milemarker (1.0.2)
       logger
+    mini_portile2 (2.8.9)
     mysql2 (0.5.7)
       bigdecimal
     parallel (2.3.0)
@@ -88,18 +89,18 @@ GEM
       rack (>= 3)
     rainbow (3.1.1)
     rake (13.4.2)
-    rbs (4.2.0)
+    rbs (4.4.1)
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (8.1.0)
+    rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
       tsort
     regexp_parser (2.13.1)
-    reline (0.7.0)
-      io-console (~> 0.5)
+    reline (0.8.0)
+      io-console (~> 0.9)
     rspec (3.13.2)
       rspec-core (~> 3.13.0)
       rspec-expectations (~> 3.13.0)
@@ -136,6 +137,8 @@ GEM
       bigdecimal
     simplecov (1.3.2)
     simplecov-lcov (0.9.0)
+    sqlite3 (2.10.2)
+      mini_portile2 (~> 2.8.0)
     sqlite3 (2.10.2-aarch64-linux-gnu)
     sqlite3 (2.10.2-x86_64-linux-gnu)
     standard (1.57.0)
